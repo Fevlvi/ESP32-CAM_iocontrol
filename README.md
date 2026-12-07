@@ -13,3 +13,4 @@
 | 2026-12-08 01:42:42 | 120.5 | 200 | [Link](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/py-test-1796676162/test_image.jpg) |
 | 2026-12-08 01:43:47 | 120.5 | 200 | [Link](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/py-test-1796676227/test_image.jpg) |
 | 2026-12-08 01:44:01 | 120.5 | 200 | [Link](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/py-test-1796676241/test_image.jpg) |
+| 2026-12-08 01:44:35 | 120.5 | 200 | [Link](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/py-test-1796676275/test_image3.jpg) |
