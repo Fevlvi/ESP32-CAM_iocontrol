@@ -10,3 +10,4 @@
 | Timestamp | Brightness | Contrast | Image URL |
 | :--- | :--- | :--- | :--- |
 | 2026-12-08 12:00:00 | 150.5 | 200 | [Ссылка](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/test-manual-1/default.jpg) |
+| 2026-12-08 01:42:42 | 120.5 | 200 | [Link](https://github.com/Fevlvi/ESP32-CAM_iocontrol/releases/download/py-test-1796676162/test_image.jpg) |
